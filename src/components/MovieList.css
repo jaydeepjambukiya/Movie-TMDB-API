@@ -1,0 +1,37 @@
+.movie-list-container {
+  padding: 20px;
+}
+
+.section-title {
+  color: #222;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);  /* ✅ Desktop: 7 movies */
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Tablet (<= 992px) */
+@media (max-width: 992px) {
+  .movie-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Large Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .movie-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Small Mobile (<= 480px) */
+@media (max-width: 480px) {
+  .movie-list {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

@@ -1,0 +1,43 @@
+.movie-details {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+}
+
+.poster-section img {
+  width: 320px;
+  border-radius: 10px;
+}
+
+.info-section {
+  flex: 1;
+}
+
+.info-section h1 {
+  margin-bottom: 10px;
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #ff3d3d;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.download-btn:hover {
+  background: #e63232;
+}
+
+@media (max-width: 768px) {
+  .movie-details {
+    flex-direction: column;
+  }
+
+  .poster-section img {
+    width: 100%;
+  }
+}
